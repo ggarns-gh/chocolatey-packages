@@ -1,3 +1,3 @@
-﻿$cliVersion = "1.28.0"
-$url64bit   = 'https://github.com/databricks/cli/releases/download/v1.28.0/databricks_cli_1.28.0_windows_amd64.zip'
-$checksum64 = '476b8b7034d3c24e490e5328694a775bf66bb4b4b98b953c8c677ff46fc72a38'
+﻿$cliVersion = "1.29.0"
+$url64bit   = 'https://github.com/databricks/cli/releases/download/v1.29.0/databricks_cli_1.29.0_windows_amd64.zip'
+$checksum64 = 'ed28ee0bca681397c2dff99625abbaa8d45902fff038919adcdb3f85d47d86c4'
